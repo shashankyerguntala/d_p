@@ -1,0 +1,24 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pyspark==3.5.1
+pydantic==2.9.2
+python-dotenv==1.0.1
+openai==1.51.0
+pytest==8.3.3
+httpx==0.27.2
+python-multipart==0.0.9
+openpyxl==3.1.5
+
+# NOTE: the Excel *reader* used by app/excel_handler.py (com.crealytics:spark-excel)
+# is a Spark/Scala package, NOT a pip package. It is loaded at Spark runtime via
+# --packages / spark.jars.packages. See README.md "Spark Excel connector setup".
+
+# OPTIONAL: PySpark needs a JVM. If you don't have a system Java Development Kit
+# installed (and can't install one due to admin/approval restrictions, e.g. on a
+# locked-down office laptop), uncomment the line below. jdk4py ships a full JDK
+# as a normal pip-installable wheel - no installer, no admin rights, nothing for
+# IT to approve beyond your usual `pip install`. app/config.py auto-detects it
+# and sets JAVA_HOME for you; if a system Java is already on PATH or JAVA_HOME
+# is already set, jdk4py is skipped and your system Java is used instead.
+# jdk4py
+

@@ -1,0 +1,25 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
+
+# App runtime data
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+tmp_exec/
+
+# OS
+.DS_Store
